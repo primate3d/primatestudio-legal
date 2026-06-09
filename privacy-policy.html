@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité – SnapImmo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+      line-height: 1.7;
+    }
+    h1 { color: #1a1a2e; font-size: 1.8em; }
+    h2 { color: #1a1a2e; font-size: 1.2em; margin-top: 2em; }
+    a { color: #4a90d9; }
+    .date { color: #888; font-size: 0.9em; }
+    hr { border: none; border-top: 1px solid #eee; margin: 2em 0; }
+  </style>
+</head>
+<body>
+
+  <h1>Politique de confidentialité – SnapImmo</h1>
+  <p class="date">Dernière mise à jour : juin 2026</p>
+
+  <p>SnapImmo est une application mobile destinée aux agents immobiliers indépendants, développée par Primate Studio. Cette politique décrit comment nous collectons, utilisons et protégeons vos données personnelles.</p>
+
+  <hr>
+
+  <h2>1. Données collectées</h2>
+  <p>Dans le cadre de l'utilisation de SnapImmo, nous collectons les données suivantes :</p>
+  <ul>
+    <li><strong>Données de compte :</strong> adresse email et mot de passe (authentification Firebase)</li>
+    <li><strong>Données métier :</strong> fiches de biens immobiliers, descriptions, prix, photos, contacts acheteurs/locataires, rendez-vous</li>
+    <li><strong>Données de localisation :</strong> position GPS utilisée uniquement lors de la création d'une fiche bien, pour remplir automatiquement l'adresse</li>
+    <li><strong>Données audio :</strong> enregistrements vocaux utilisés uniquement pour la transcription automatique via l'API OpenAI Whisper. L'audio n'est pas conservé après transcription</li>
+    <li><strong>Données techniques :</strong> journaux d'erreurs via Firebase Crashlytics</li>
+  </ul>
+
+  <h2>2. Utilisation des données</h2>
+  <p>Les données collectées sont utilisées exclusivement pour :</p>
+  <ul>
+    <li>Fournir les fonctionnalités de l'application (création de fiches, génération d'annonces, agenda)</li>
+    <li>Améliorer la fiabilité de l'application (rapports de crash anonymisés)</li>
+    <li>Authentifier les utilisateurs de manière sécurisée</li>
+  </ul>
+  <p>Nous n'utilisons pas vos données à des fins publicitaires, et nous ne les vendons à aucun tiers.</p>
+
+  <h2>3. Partage des données</h2>
+  <p>Vos données peuvent être transmises aux services tiers suivants, dans le strict cadre du fonctionnement de l'application :</p>
+  <ul>
+    <li><strong>Google Firebase</strong> (authentification, base de données, stockage, crashlytics) – <a href="https://firebase.google.com/support/privacy" target="_blank">politique de confidentialité</a></li>
+    <li><strong>OpenAI</strong> (transcription vocale via Whisper) – <a href="https://openai.com/policies/privacy-policy" target="_blank">politique de confidentialité</a> – l'audio est transmis uniquement pour transcription et n'est pas conservé par OpenAI</li>
+  </ul>
+
+  <h2>4. Conservation des données</h2>
+  <p>Vos données sont conservées tant que votre compte est actif. Vous pouvez demander la suppression de votre compte et de toutes vos données à tout moment en contactant : <a href="mailto:contact@primatestudio.fr">contact@primatestudio.fr</a></p>
+
+  <h2>5. Sécurité</h2>
+  <p>Les données sont stockées sur les serveurs sécurisés de Google Firebase. Les accès sont contrôlés par des règles de sécurité Firestore limitant chaque utilisateur à ses propres données. Les communications sont chiffrées via HTTPS.</p>
+
+  <h2>6. Vos droits (RGPD)</h2>
+  <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :</p>
+  <ul>
+    <li>Droit d'accès à vos données</li>
+    <li>Droit de rectification</li>
+    <li>Droit à l'effacement (droit à l'oubli)</li>
+    <li>Droit à la portabilité</li>
+    <li>Droit d'opposition</li>
+  </ul>
+  <p>Pour exercer ces droits, contactez-nous à : <a href="mailto:contact@primatestudio.fr">contact@primatestudio.fr</a></p>
+
+  <h2>7. Permissions Android</h2>
+  <p>L'application demande les permissions suivantes :</p>
+  <ul>
+    <li><strong>Microphone :</strong> pour la dictée vocale lors de la création de fiches</li>
+    <li><strong>Caméra :</strong> pour photographier les biens immobiliers</li>
+    <li><strong>Localisation :</strong> pour géolocaliser automatiquement un bien lors de la création de fiche</li>
+    <li><strong>Stockage :</strong> pour accéder aux photos de la galerie</li>
+  </ul>
+  <p>Ces permissions ne sont utilisées qu'au moment où vous les déclenchez activement dans l'application.</p>
+
+  <h2>8. Contact</h2>
+  <p>Pour toute question relative à cette politique de confidentialité :<br>
+  <strong>Primate Studio</strong><br>
+  Email : <a href="mailto:contact@primatestudio.fr">contact@primatestudio.fr</a></p>
+
+</body>
+</html>
